@@ -82,7 +82,7 @@ I also like that it can coexist with npm, if you have some special needs that it
 The project has similar [motivation](https://pnpm.io/motivation) than my needs, even it's name stands for [performant npm](https://pnpm.io/faq#what-does-pnpm-stand-for).
 
 <!-- https://twitter.com/HemSays/status/1434921646083563525 -->
-{{< twitter HemSays 1434921646083563525 >}}
+{{< x user="HemSays" id="1434921646083563525" >}}
 
 ## Getting started with pnpm
 

@@ -1,9 +1,10 @@
 baseURL: https://budavariam.github.io/
-languageCode: en-us
+locale: en-us
 title: Mátyás Budavári
 description: Developer from Szeged
 theme: "PaperModBudavariam"
-paginate: 25
+pagination:
+  pagerSize: 25
 
 enableRobotsTXT: true
 enableInlineShortcodes: true
@@ -60,6 +61,7 @@ params:
 
     ShowReadingTime: true
     ShowShareButtons: true
+    ShowCodeCopyButtons: true
     disableSpecial1stPost: false
     comments: true
     hidemeta: false
