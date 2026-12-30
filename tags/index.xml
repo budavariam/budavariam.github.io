@@ -1,1064 +1,836 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/</link>
     <description>Recent content in Tags on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 04 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 04 Feb 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>beginner</title>
+      <title>Beginner</title>
       <link>https://budavariam.github.io/tags/beginner/</link>
       <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/beginner/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>developer-toolbox</title>
+      <title>Developer-Toolbox</title>
       <link>https://budavariam.github.io/tags/developer-toolbox/</link>
       <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/developer-toolbox/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>git</title>
+      <title>Git</title>
       <link>https://budavariam.github.io/tags/git/</link>
       <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/git/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>version-control</title>
+      <title>Version-Control</title>
       <link>https://budavariam.github.io/tags/version-control/</link>
       <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/version-control/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>cnc</title>
+      <title>Cnc</title>
       <link>https://budavariam.github.io/tags/cnc/</link>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/cnc/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>generative-art</title>
+      <title>Generative-Art</title>
       <link>https://budavariam.github.io/tags/generative-art/</link>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/generative-art/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>hackathon</title>
+      <title>Hackathon</title>
       <link>https://budavariam.github.io/tags/hackathon/</link>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/hackathon/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>maze</title>
+      <title>Maze</title>
       <link>https://budavariam.github.io/tags/maze/</link>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/maze/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>plotter</title>
+      <title>Plotter</title>
       <link>https://budavariam.github.io/tags/plotter/</link>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/plotter/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>ai</title>
+      <title>Ai</title>
       <link>https://budavariam.github.io/tags/ai/</link>
       <pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/ai/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>claude-code</title>
+      <title>Claude-Code</title>
       <link>https://budavariam.github.io/tags/claude-code/</link>
       <pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/claude-code/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>openscad</title>
+      <title>Openscad</title>
       <link>https://budavariam.github.io/tags/openscad/</link>
       <pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/openscad/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>prompt-engineering</title>
+      <title>Prompt-Engineering</title>
       <link>https://budavariam.github.io/tags/prompt-engineering/</link>
       <pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/prompt-engineering/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>comfyui</title>
+      <title>Comfyui</title>
       <link>https://budavariam.github.io/tags/comfyui/</link>
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/comfyui/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>ollama</title>
+      <title>Ollama</title>
       <link>https://budavariam.github.io/tags/ollama/</link>
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/ollama/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>iterm2</title>
+      <title>Iterm2</title>
       <link>https://budavariam.github.io/tags/iterm2/</link>
       <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/iterm2/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>prodictivity</title>
+      <title>Prodictivity</title>
       <link>https://budavariam.github.io/tags/prodictivity/</link>
       <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/prodictivity/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>programming</title>
+      <title>Programming</title>
       <link>https://budavariam.github.io/tags/programming/</link>
       <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/programming/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>challenge</title>
+      <title>Challenge</title>
       <link>https://budavariam.github.io/tags/challenge/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/challenge/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>eink</title>
+      <title>Eink</title>
       <link>https://budavariam.github.io/tags/eink/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/eink/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>esp32</title>
+      <title>Esp32</title>
       <link>https://budavariam.github.io/tags/esp32/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/esp32/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>iot</title>
+      <title>Iot</title>
       <link>https://budavariam.github.io/tags/iot/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/iot/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>my-solution</title>
+      <title>My-Solution</title>
       <link>https://budavariam.github.io/tags/my-solution/</link>
       <pubDate>Thu, 30 May 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/my-solution/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>teaching</title>
+      <title>Teaching</title>
       <link>https://budavariam.github.io/tags/teaching/</link>
       <pubDate>Thu, 30 May 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/teaching/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>competition</title>
+      <title>Competition</title>
       <link>https://budavariam.github.io/tags/competition/</link>
       <pubDate>Wed, 29 Nov 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/competition/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>oitm</title>
+      <title>Oitm</title>
       <link>https://budavariam.github.io/tags/oitm/</link>
       <pubDate>Wed, 29 Nov 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/oitm/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>my-opinion</title>
+      <title>My-Opinion</title>
       <link>https://budavariam.github.io/tags/my-opinion/</link>
       <pubDate>Sat, 08 Apr 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/my-opinion/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>build</title>
+      <title>Build</title>
       <link>https://budavariam.github.io/tags/build/</link>
       <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/build/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>lit-element</title>
+      <title>Lit-Element</title>
       <link>https://budavariam.github.io/tags/lit-element/</link>
       <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/lit-element/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>vscode</title>
+      <title>Vscode</title>
       <link>https://budavariam.github.io/tags/vscode/</link>
       <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/vscode/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>android</title>
+      <title>Android</title>
       <link>https://budavariam.github.io/tags/android/</link>
       <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/android/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>markdown</title>
+      <title>Markdown</title>
       <link>https://budavariam.github.io/tags/markdown/</link>
       <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/markdown/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>obsidian</title>
+      <title>Obsidian</title>
       <link>https://budavariam.github.io/tags/obsidian/</link>
       <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/obsidian/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>productivity</title>
+      <title>Productivity</title>
       <link>https://budavariam.github.io/tags/productivity/</link>
       <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/productivity/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>team-lead</title>
+      <title>Team-Lead</title>
       <link>https://budavariam.github.io/tags/team-lead/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/team-lead/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>cheatsheet</title>
+      <title>Cheatsheet</title>
       <link>https://budavariam.github.io/tags/cheatsheet/</link>
       <pubDate>Sat, 19 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/cheatsheet/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>kubernetes</title>
+      <title>Kubernetes</title>
       <link>https://budavariam.github.io/tags/kubernetes/</link>
       <pubDate>Sat, 19 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/kubernetes/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>go</title>
+      <title>Go</title>
       <link>https://budavariam.github.io/tags/go/</link>
       <pubDate>Thu, 14 Jul 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/go/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>hugo</title>
+      <title>Hugo</title>
       <link>https://budavariam.github.io/tags/hugo/</link>
       <pubDate>Thu, 14 Jul 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/hugo/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>javascript</title>
+      <title>Javascript</title>
       <link>https://budavariam.github.io/tags/javascript/</link>
       <pubDate>Wed, 15 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/javascript/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>node</title>
+      <title>Node</title>
       <link>https://budavariam.github.io/tags/node/</link>
       <pubDate>Wed, 15 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/node/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>pnpm</title>
+      <title>Pnpm</title>
       <link>https://budavariam.github.io/tags/pnpm/</link>
       <pubDate>Wed, 15 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/pnpm/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>site-updates</title>
+      <title>Site-Updates</title>
       <link>https://budavariam.github.io/tags/site-updates/</link>
       <pubDate>Fri, 10 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/site-updates/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>ads</title>
+      <title>Ads</title>
       <link>https://budavariam.github.io/tags/ads/</link>
       <pubDate>Thu, 09 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/ads/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>adsense</title>
+      <title>Adsense</title>
       <link>https://budavariam.github.io/tags/adsense/</link>
       <pubDate>Thu, 09 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/adsense/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>google</title>
+      <title>Google</title>
       <link>https://budavariam.github.io/tags/google/</link>
       <pubDate>Thu, 09 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/google/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>SEO</title>
       <link>https://budavariam.github.io/tags/seo/</link>
       <pubDate>Thu, 09 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/seo/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>cli</title>
+      <title>Cli</title>
       <link>https://budavariam.github.io/tags/cli/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/cli/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>diagram</title>
+      <title>Diagram</title>
       <link>https://budavariam.github.io/tags/diagram/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/diagram/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>github</title>
+      <title>Github</title>
       <link>https://budavariam.github.io/tags/github/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/github/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>mermaid</title>
+      <title>Mermaid</title>
       <link>https://budavariam.github.io/tags/mermaid/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/mermaid/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>config</title>
+      <title>Config</title>
       <link>https://budavariam.github.io/tags/config/</link>
       <pubDate>Mon, 04 Apr 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/config/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>dotfiles</title>
+      <title>Dotfiles</title>
       <link>https://budavariam.github.io/tags/dotfiles/</link>
       <pubDate>Mon, 04 Apr 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/dotfiles/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>quick-tip</title>
+      <title>Quick-Tip</title>
       <link>https://budavariam.github.io/tags/quick-tip/</link>
       <pubDate>Mon, 04 Apr 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/quick-tip/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>react</title>
+      <title>React</title>
       <link>https://budavariam.github.io/tags/react/</link>
       <pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/react/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>css</title>
+      <title>Css</title>
       <link>https://budavariam.github.io/tags/css/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/css/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>css-battle</title>
+      <title>Css-Battle</title>
       <link>https://budavariam.github.io/tags/css-battle/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/css-battle/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>next.js</title>
+      <title>Next.js</title>
       <link>https://budavariam.github.io/tags/next.js/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/next.js/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>tailwind.css</title>
+      <title>Tailwind.css</title>
       <link>https://budavariam.github.io/tags/tailwind.css/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/tailwind.css/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>python</title>
+      <title>Python</title>
       <link>https://budavariam.github.io/tags/python/</link>
       <pubDate>Sun, 13 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/python/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>docker</title>
+      <title>Docker</title>
       <link>https://budavariam.github.io/tags/docker/</link>
       <pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/docker/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>java</title>
+      <title>Java</title>
       <link>https://budavariam.github.io/tags/java/</link>
       <pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/java/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>log4shell</title>
+      <title>Log4shell</title>
       <link>https://budavariam.github.io/tags/log4shell/</link>
       <pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/log4shell/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>security</title>
+      <title>Security</title>
       <link>https://budavariam.github.io/tags/security/</link>
       <pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/security/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>chatbot</title>
+      <title>Chatbot</title>
       <link>https://budavariam.github.io/tags/chatbot/</link>
       <pubDate>Sun, 12 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/chatbot/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>slack</title>
+      <title>Slack</title>
       <link>https://budavariam.github.io/tags/slack/</link>
       <pubDate>Sun, 12 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/slack/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>microsoft</title>
+      <title>Microsoft</title>
       <link>https://budavariam.github.io/tags/microsoft/</link>
       <pubDate>Sat, 20 Nov 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/microsoft/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>mssql</title>
+      <title>Mssql</title>
       <link>https://budavariam.github.io/tags/mssql/</link>
       <pubDate>Sat, 20 Nov 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/mssql/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>sql</title>
+      <title>Sql</title>
       <link>https://budavariam.github.io/tags/sql/</link>
       <pubDate>Sat, 20 Nov 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/sql/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>apps-script</title>
+      <title>Apps-Script</title>
       <link>https://budavariam.github.io/tags/apps-script/</link>
       <pubDate>Sat, 25 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/apps-script/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>calendar</title>
+      <title>Calendar</title>
       <link>https://budavariam.github.io/tags/calendar/</link>
       <pubDate>Sat, 25 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/calendar/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>email</title>
+      <title>Email</title>
       <link>https://budavariam.github.io/tags/email/</link>
       <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/email/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>smtp</title>
+      <title>Smtp</title>
       <link>https://budavariam.github.io/tags/smtp/</link>
       <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/smtp/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>telnet</title>
+      <title>Telnet</title>
       <link>https://budavariam.github.io/tags/telnet/</link>
       <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/telnet/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>gatsby</title>
+      <title>Gatsby</title>
       <link>https://budavariam.github.io/tags/gatsby/</link>
       <pubDate>Mon, 17 May 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/gatsby/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>github-actions</title>
+      <title>Github-Actions</title>
       <link>https://budavariam.github.io/tags/github-actions/</link>
       <pubDate>Mon, 17 May 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/github-actions/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>dash</title>
+      <title>Dash</title>
       <link>https://budavariam.github.io/tags/dash/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/dash/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>dataviz</title>
+      <title>Dataviz</title>
       <link>https://budavariam.github.io/tags/dataviz/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/dataviz/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>plotly</title>
+      <title>Plotly</title>
       <link>https://budavariam.github.io/tags/plotly/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/plotly/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>strava</title>
+      <title>Strava</title>
       <link>https://budavariam.github.io/tags/strava/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/strava/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>text-editor</title>
+      <title>Text-Editor</title>
       <link>https://budavariam.github.io/tags/text-editor/</link>
       <pubDate>Sat, 13 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/text-editor/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>vim</title>
+      <title>Vim</title>
       <link>https://budavariam.github.io/tags/vim/</link>
       <pubDate>Sat, 13 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/vim/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>shell</title>
+      <title>Shell</title>
       <link>https://budavariam.github.io/tags/shell/</link>
       <pubDate>Sat, 06 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/shell/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>template</title>
+      <title>Template</title>
       <link>https://budavariam.github.io/tags/template/</link>
       <pubDate>Tue, 02 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/template/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>byobu</title>
+      <title>Byobu</title>
       <link>https://budavariam.github.io/tags/byobu/</link>
       <pubDate>Sat, 27 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/byobu/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>screen</title>
+      <title>Screen</title>
       <link>https://budavariam.github.io/tags/screen/</link>
       <pubDate>Sat, 27 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/screen/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>ssh</title>
+      <title>Ssh</title>
       <link>https://budavariam.github.io/tags/ssh/</link>
       <pubDate>Sat, 27 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/ssh/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>tmux</title>
+      <title>Tmux</title>
       <link>https://budavariam.github.io/tags/tmux/</link>
       <pubDate>Sat, 27 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/tmux/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>AWK</title>
       <link>https://budavariam.github.io/tags/awk/</link>
       <pubDate>Thu, 18 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/awk/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>grep</title>
+      <title>Grep</title>
       <link>https://budavariam.github.io/tags/grep/</link>
       <pubDate>Thu, 18 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/grep/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>sed</title>
+      <title>Sed</title>
       <link>https://budavariam.github.io/tags/sed/</link>
       <pubDate>Thu, 18 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/sed/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>theme</title>
+      <title>Theme</title>
       <link>https://budavariam.github.io/tags/theme/</link>
       <pubDate>Wed, 27 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/theme/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>multi-clipboard</title>
+      <title>Multi-Clipboard</title>
       <link>https://budavariam.github.io/tags/multi-clipboard/</link>
       <pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/multi-clipboard/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>regex</title>
+      <title>Regex</title>
       <link>https://budavariam.github.io/tags/regex/</link>
       <pubDate>Mon, 18 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/regex/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>version-manager</title>
+      <title>Version-Manager</title>
       <link>https://budavariam.github.io/tags/version-manager/</link>
       <pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/version-manager/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>database</title>
+      <title>Database</title>
       <link>https://budavariam.github.io/tags/database/</link>
       <pubDate>Tue, 05 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/database/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>postgres</title>
+      <title>Postgres</title>
       <link>https://budavariam.github.io/tags/postgres/</link>
       <pubDate>Tue, 05 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/postgres/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>lambda</title>
+      <title>Lambda</title>
       <link>https://budavariam.github.io/tags/lambda/</link>
       <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/lambda/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>mapbox</title>
+      <title>Mapbox</title>
       <link>https://budavariam.github.io/tags/mapbox/</link>
       <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/mapbox/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>snowflake</title>
+      <title>Snowflake</title>
       <link>https://budavariam.github.io/tags/snowflake/</link>
       <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/snowflake/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>reveal.js</title>
+      <title>Reveal.js</title>
       <link>https://budavariam.github.io/tags/reveal.js/</link>
       <pubDate>Thu, 17 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/reveal.js/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>slideshow</title>
+      <title>Slideshow</title>
       <link>https://budavariam.github.io/tags/slideshow/</link>
       <pubDate>Thu, 17 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/slideshow/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>advent-of-code</title>
+      <title>Advent-of-Code</title>
       <link>https://budavariam.github.io/tags/advent-of-code/</link>
       <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/advent-of-code/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>site-description</title>
+      <title>Site-Description</title>
       <link>https://budavariam.github.io/tags/site-description/</link>
       <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/site-description/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>keyboard</title>
+      <title>Keyboard</title>
       <link>https://budavariam.github.io/tags/keyboard/</link>
       <pubDate>Sat, 19 Sep 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/keyboard/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>my-advice</title>
+      <title>My-Advice</title>
       <link>https://budavariam.github.io/tags/my-advice/</link>
       <pubDate>Sat, 19 Sep 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/my-advice/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>component-library</title>
+      <title>Component-Library</title>
       <link>https://budavariam.github.io/tags/component-library/</link>
       <pubDate>Sat, 04 Jul 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/component-library/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>storybook</title>
+      <title>Storybook</title>
       <link>https://budavariam.github.io/tags/storybook/</link>
       <pubDate>Sat, 04 Jul 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/storybook/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>hosting</title>
+      <title>Hosting</title>
       <link>https://budavariam.github.io/tags/hosting/</link>
       <pubDate>Sun, 14 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/hosting/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>html</title>
+      <title>Html</title>
       <link>https://budavariam.github.io/tags/html/</link>
       <pubDate>Mon, 11 May 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/html/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>fzf</title>
+      <title>Fzf</title>
       <link>https://budavariam.github.io/tags/fzf/</link>
       <pubDate>Mon, 27 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/fzf/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>zsh</title>
+      <title>Zsh</title>
       <link>https://budavariam.github.io/tags/zsh/</link>
       <pubDate>Mon, 27 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/zsh/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>emmet</title>
+      <title>Emmet</title>
       <link>https://budavariam.github.io/tags/emmet/</link>
       <pubDate>Sun, 12 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/emmet/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>font</title>
+      <title>Font</title>
       <link>https://budavariam.github.io/tags/font/</link>
       <pubDate>Sat, 08 Feb 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/font/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>devops</title>
+      <title>Devops</title>
       <link>https://budavariam.github.io/tags/devops/</link>
       <pubDate>Sat, 18 Jan 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/devops/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>elk-stack</title>
+      <title>Elk-Stack</title>
       <link>https://budavariam.github.io/tags/elk-stack/</link>
       <pubDate>Sat, 18 Jan 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/elk-stack/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>logs</title>
+      <title>Logs</title>
       <link>https://budavariam.github.io/tags/logs/</link>
       <pubDate>Sat, 18 Jan 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/tags/logs/</guid>
       <description></description>
     </item>
-    
   </channel>
 </rss>

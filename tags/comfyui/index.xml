@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>comfyui on Mátyás Budavári</title>
+    <title>Comfyui on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/comfyui/</link>
-    <description>Recent content in comfyui on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Comfyui on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 29 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/comfyui/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 29 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/comfyui/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Starschema Hackathon 2025</title>
       <link>https://budavariam.github.io/posts/2025/10/29/starschema-hackathon-2025/</link>
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2025/10/29/starschema-hackathon-2025/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s been a while since I wrote a post. Last weekend was a typical bridge
 workday, when the company usually gives an option to work on something mind
 blowing and fun.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

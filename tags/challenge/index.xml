@@ -1,111 +1,105 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>challenge on Mátyás Budavári</title>
+    <title>Challenge on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/challenge/</link>
-    <description>Recent content in challenge on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Challenge on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 03 Aug 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/challenge/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 03 Aug 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/challenge/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>August Starschema Hackathon</title>
       <link>https://budavariam.github.io/posts/2024/08/03/august-starschema-hackathon/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2024/08/03/august-starschema-hackathon/</guid>
-      <description>Today was a moved working day because Hungarian national holiday 20th of August is going to be a Tuesday, and we won&amp;rsquo;t work on Monday. In our company if it&amp;rsquo;s a Saturday working day it most likely means that there is a hackathon!
-This time I haven&amp;rsquo;t found a project beforehand that I could fully align with, and the one I considered joining already had a bunch of people. This time I wanted to create something, and learn new stuff.</description>
+      <description>&lt;p&gt;Today was a moved working day because Hungarian national holiday 20th of August is going to be a Tuesday,
+and we won&amp;rsquo;t work on Monday.
+In our company if it&amp;rsquo;s a Saturday working day it most likely means that there is a hackathon!&lt;/p&gt;
+&lt;p&gt;This time I haven&amp;rsquo;t found a project beforehand that I could fully align with,
+and the one I considered joining already had a bunch of people.
+This time I wanted to create something, and learn new stuff.
+In the morning I packed a bunch of microcontrollers, sensors, displays in hopes that I could tinker with them,
+and explore it together with someone.
+After orientation, I met a colleague who was planning on working alone on an open source project related to robotics,
+it was a match made in heaven.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2023</title>
       <link>https://budavariam.github.io/posts/2023/11/29/oitm-2023/</link>
       <pubDate>Wed, 29 Nov 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/11/29/oitm-2023/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://megmerettetes.hu/archivum/vi-orszagos-it-megmerettetes/&#34;&gt;7th OITM&lt;/a&gt; has just finished for me.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary, sponsored by large tech companies held in November for 7 rounds.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2022</title>
       <link>https://budavariam.github.io/posts/2022/11/29/oitm-2022/</link>
       <pubDate>Tue, 29 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/11/29/oitm-2022/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://megmerettetes.hu/archivum/vi-orszagos-it-megmerettetes/&#34;&gt;6th OITM&lt;/a&gt; has just finished for me.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary, sponsored by large tech companies held in November for 7 rounds.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2022 (again!)</title>
       <link>https://budavariam.github.io/posts/2022/10/15/starschema-hackathon-2022-again/</link>
       <pubDate>Sat, 15 Oct 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/10/15/starschema-hackathon-2022-again/</guid>
       <description>&lt;p&gt;Luckily this year had another transferred working day, and the tradition continues: our company gifted us with an opportunity to work on some fun projects in this Saturday working day.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2022</title>
       <link>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</link>
       <pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</guid>
       <description>&lt;p&gt;New Year, new transferred working day. Luckily we had the opportunity to do something fun in a Saturday instead of just extending our work week. So we had another Hackathon! 🎉&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2021</title>
       <link>https://budavariam.github.io/posts/2021/12/15/oitm-2021/</link>
       <pubDate>Wed, 15 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/12/15/oitm-2021/</guid>
       <description>&lt;p&gt;Another year has passed, and the &lt;a href=&#34;https://megmerettetes.hu/archivum/v-oitm/&#34;&gt;5th OITM&lt;/a&gt; has finished.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary,  sponsored by large tech companies.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2021</title>
       <link>https://budavariam.github.io/posts/2021/12/12/starschema-hackathon-2021/</link>
       <pubDate>Sun, 12 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/12/12/starschema-hackathon-2021/</guid>
       <description>&lt;p&gt;In Hungary, around the end of the year, we usually have some mandatory transferred workdays,
 when we have to work on Saturdays instead of the days around holidays.
 It&amp;rsquo;s not unusual for companies to let their workers spend their time in a more fun way,
 that&amp;rsquo;s what we did with an optional hackathon.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2020</title>
       <link>https://budavariam.github.io/posts/2020/12/18/oitm-2020/</link>
       <pubDate>Fri, 18 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/18/oitm-2020/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://megmerettetes.hu/archivum/iv-oitm/&#34;&gt;4th OITM&lt;/a&gt; has finished.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary sponsored by large tech companies.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Advent Of Code</title>
       <link>https://budavariam.github.io/posts/2020/12/01/advent-of-code/</link>
       <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/01/advent-of-code/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s the time of the year when many people start to countdown with their advent calendars.
 For coders, there is a special kind of calendar
 that keeps us busy and help us prepare for the celebration.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>First MakeoverMonday submission</title>
       <link>https://budavariam.github.io/posts/2020/06/08/first-makeovermonday-submission/</link>
       <pubDate>Mon, 08 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/08/first-makeovermonday-submission/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve started to learn how to create Visualizations with Tableau for a few weeks now. Today I&amp;rsquo;ve submitted my solution to the recent &lt;a href=&#34;https://www.makeovermonday.co.uk/data/&#34;&gt;MakeoverMonday&lt;/a&gt; challenge (2020 #23).&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

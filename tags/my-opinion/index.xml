@@ -1,65 +1,61 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>my-opinion on Mátyás Budavári</title>
+    <title>My-Opinion on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/my-opinion/</link>
-    <description>Recent content in my-opinion on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in My-Opinion on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 08 Apr 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/my-opinion/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 08 Apr 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/my-opinion/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Moving To A New Machine</title>
       <link>https://budavariam.github.io/posts/2023/04/08/moving-to-a-new-machine/</link>
       <pubDate>Sat, 08 Apr 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/04/08/moving-to-a-new-machine/</guid>
       <description>&lt;p&gt;I like to set up certain things when I move to a new machine.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Organizing Project Scripts</title>
       <link>https://budavariam.github.io/posts/2023/03/06/organizing-project-scripts/</link>
       <pubDate>Mon, 06 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/03/06/organizing-project-scripts/</guid>
       <description>&lt;p&gt;Working on a project often comes with many different scripts.
 When I switch between projects and languages sometimes I found it tiring having to figure out what buld tool I&amp;rsquo;m using an how to execute those scripts that are lying around. I&amp;rsquo;m looking for a unified solution.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Manager Readme</title>
       <link>https://budavariam.github.io/posts/2023/01/03/manager-readme/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/01/03/manager-readme/</guid>
       <description>&lt;p&gt;As the new year approached, I wanted to write a Team Leader manifesto or a document to catch how it feels to be a team leader after one year.
 To summarize what I learned or to help new team leaders with what to expect.&lt;/p&gt;
 &lt;p&gt;I found this Manager Readme format and wanted to try it out.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Supercharge your command line</title>
       <link>https://budavariam.github.io/posts/2020/04/27/supercharge-your-command-line/</link>
       <pubDate>Mon, 27 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/04/27/supercharge-your-command-line/</guid>
       <description>&lt;p&gt;The commmand line can be your best friend during development, if you take some time to get to know its capabilities.
 But even if you know what it can help you with, you can still extend it.
 I&amp;rsquo;d like to introduce you some of my favourite tools, &lt;code&gt;fzf&lt;/code&gt;, and &lt;code&gt;oh-my-zsh&lt;/code&gt;.
 By the end of this post I hope you&amp;rsquo;ll see how well they can work together with you.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Developer font</title>
       <link>https://budavariam.github.io/posts/2020/02/08/developer-font/</link>
       <pubDate>Sat, 08 Feb 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/02/08/developer-font/</guid>
       <description>&lt;p&gt;A few days ago I came across a tweet about &lt;a href=&#34;https://www.jetbrains.com/lp/mono/&#34;&gt;Jetbrains Mono&lt;/a&gt;,
 the new free and open source font of Jetbrains.
 I have never used custom fonts for my developer environments, so I thought it would be a good start to give it a shot.
 Long story short, it was totally worth it.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

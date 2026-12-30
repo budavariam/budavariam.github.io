@@ -1,68 +1,63 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>javascript on Mátyás Budavári</title>
+    <title>Javascript on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/javascript/</link>
-    <description>Recent content in javascript on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Javascript on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 15 Jun 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 15 Jun 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Save Disk Space with pnpm</title>
       <link>https://budavariam.github.io/posts/2022/06/15/save-disk-space-with-pnpm/</link>
       <pubDate>Wed, 15 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/06/15/save-disk-space-with-pnpm/</guid>
       <description>&lt;p&gt;I like to write my projects in JavaScript.
 Since I don&amp;rsquo;t have time to juggle between all of them, it&amp;rsquo;s inevitable that they&amp;rsquo;re abandoned after a while and left as they were last touched for eternity.
 I bet this story feels familiar.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Mermaid Diagrams</title>
       <link>https://budavariam.github.io/posts/2022/05/16/mermaid-diagrams/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/05/16/mermaid-diagrams/</guid>
       <description>&lt;p&gt;A picture is worth a thousand words. It&amp;rsquo;s easier to explain the architecture and data flows with diagrams, than with lengthy paragraps.&lt;/p&gt;
 &lt;p&gt;Developers like to stick to their text editors.
 &lt;a href=&#34;https://mermaid-js.github.io/mermaid/&#34;&gt;Mermaid&lt;/a&gt; lets them create flowcharts, sequence diagrams, pie charts and many more diagrams in a declarative way.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2022</title>
       <link>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</link>
       <pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</guid>
       <description>&lt;p&gt;New Year, new transferred working day. Luckily we had the opportunity to do something fun in a Saturday instead of just extending our work week. So we had another Hackathon! 🎉&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>CSS Battle Showcase</title>
       <link>https://budavariam.github.io/posts/2022/03/14/css-battle-showcase/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/14/css-battle-showcase/</guid>
       <description>&lt;p&gt;I came across &lt;a href=&#34;https://cssbattle.dev&#34;&gt;CSS Battle&lt;/a&gt; last year. I tried code golfs before, but this is a whole new level.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Process *nix pipe with a script</title>
       <link>https://budavariam.github.io/posts/2022/01/02/process-nix-pipe-with-a-script/</link>
       <pubDate>Sun, 02 Jan 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/01/02/process-nix-pipe-with-a-script/</guid>
       <description>&lt;p&gt;I came across situations in the past where I needed to modify a pipe just slightly.
 I immediately knew how to do it imperatively but could not develop a feasible chain of *nix utilities in a reasonable time.&lt;/p&gt;
 &lt;p&gt;Here&amp;rsquo;s where my knowledge of a scripting language comes in handy.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Calendar Based Absence Reporting</title>
       <link>https://budavariam.github.io/posts/2021/09/25/calendar-based-absence-reporting/</link>
       <pubDate>Sat, 25 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/09/25/calendar-based-absence-reporting/</guid>
       <description>&lt;p&gt;I have access to a Google Calendar, that contains the absence of all my colleagues as full day events.
 I work with a mostly remote team, and sometimes it&amp;rsquo;s useful to know when will my teammates leave for vacation,
@@ -70,12 +65,10 @@ even if they don&amp;rsquo;t tell me many days in advance.&lt;/p&gt;
 &lt;p&gt;I wrote a simple script, to look through the events every monday and filter the ones I&amp;rsquo;m interested in,
 then send me an email report.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Plotly Dash Development Tips</title>
       <link>https://budavariam.github.io/posts/2021/04/05/plotly-dash-development-tips/</link>
       <pubDate>Mon, 05 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/04/05/plotly-dash-development-tips/</guid>
       <description>&lt;p&gt;Last year I was working on some dash-plotly applications/dashboards.
 It was confusing at first, I learned a lot during that time, I&amp;rsquo;d like to share my gathered experience.
@@ -83,39 +76,32 @@ The docs already contain useful information, I do not wish to repeat them.
 There are many example pages in github, my goal is to collect my most visited pages here,
 so it&amp;rsquo;ll be easier to start out with development.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Reveal.js CLI</title>
       <link>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</link>
       <pubDate>Thu, 17 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</guid>
       <description>&lt;p&gt;Ever since I wrote about &lt;a href=&#34;https://budavariam.github.io/posts/2020/06/01/markdown-slideshow/&#34;&gt;VSCode Reveal&lt;/a&gt;,
 I wanted to have a command-line interface to generate the same output.
 I loved that well-configured behavior and did not want to start from scratch. Finally, I had the time to do it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>React CSSTransition appear animation with in=false and without unmountOnExit</title>
       <link>https://budavariam.github.io/posts/2020/06/18/react-csstransition-appear-animation-with-infalse-and-without-unmountonexit/</link>
       <pubDate>Thu, 18 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/18/react-csstransition-appear-animation-with-infalse-and-without-unmountonexit/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;http://reactcommunity.org/react-transition-group/css-transition&#34;&gt;React Transition group&lt;/a&gt; is a great library for animations in react.
 I want to share my experience on how to have an appear animation on components that are mounted with an &lt;code&gt;in={false}&lt;/code&gt; property.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Heroku</title>
       <link>https://budavariam.github.io/posts/2020/06/14/heroku/</link>
       <pubDate>Sun, 14 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/14/heroku/</guid>
       <description>&lt;p&gt;My favourite place to deploy simple hobby and experimental web applications
 is &lt;a href=&#34;https://www.heroku.com&#34;&gt;heroku&lt;/a&gt;.
 It has a free plan, and it&amp;rsquo;s pretty easy to
 &lt;a href=&#34;https://devcenter.heroku.com/categories/language-support&#34;&gt;get started&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

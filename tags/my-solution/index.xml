@@ -1,65 +1,60 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>my-solution on Mátyás Budavári</title>
+    <title>My-Solution on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/my-solution/</link>
-    <description>Recent content in my-solution on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in My-Solution on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 30 May 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/my-solution/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 30 May 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/my-solution/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Online Training Course Tools</title>
       <link>https://budavariam.github.io/posts/2024/05/30/online-training-course-tools/</link>
       <pubDate>Thu, 30 May 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2024/05/30/online-training-course-tools/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s time of the year that I&amp;rsquo;m preparing to share my knowledge arcoss the company.
 I tend to forget the goodies that worked for me I&amp;rsquo;ll collect them here to simplify my workflow.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>VSCode Build With Multiple Commands</title>
       <link>https://budavariam.github.io/posts/2023/03/13/vscode-build-with-multiple-commands/</link>
       <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/03/13/vscode-build-with-multiple-commands/</guid>
       <description>&lt;p&gt;In the past few weeks, I became familiar with &lt;a href=&#34;https://lit.dev/&#34;&gt;LitElement&lt;/a&gt;.
 I love the &lt;a href=&#34;https://lit.dev/docs/tools/starter-kits/&#34;&gt;starter kit&lt;/a&gt;, but I hate to start up the manual build tasks.
 Nowadays, I work with VSCode a lot, so I tried to devise a convenient vendor locked-in solution for a change.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2022</title>
       <link>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</link>
       <pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</guid>
       <description>&lt;p&gt;New Year, new transferred working day. Luckily we had the opportunity to do something fun in a Saturday instead of just extending our work week. So we had another Hackathon! 🎉&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>CSS Battle Showcase</title>
       <link>https://budavariam.github.io/posts/2022/03/14/css-battle-showcase/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/14/css-battle-showcase/</guid>
       <description>&lt;p&gt;I came across &lt;a href=&#34;https://cssbattle.dev&#34;&gt;CSS Battle&lt;/a&gt; last year. I tried code golfs before, but this is a whole new level.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Keep Your Github Contribution History</title>
       <link>https://budavariam.github.io/posts/2022/03/13/keep-your-github-contribution-history/</link>
       <pubDate>Sun, 13 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/13/keep-your-github-contribution-history/</guid>
       <description>&lt;p&gt;Have you ever been in a situation where you work for a few repositories over a prolonged time, and all of a sudden, you&amp;rsquo;re notified that you&amp;rsquo;ll no longer have access to these repos in a few weeks?&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Calendar Based Absence Reporting</title>
       <link>https://budavariam.github.io/posts/2021/09/25/calendar-based-absence-reporting/</link>
       <pubDate>Sat, 25 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/09/25/calendar-based-absence-reporting/</guid>
       <description>&lt;p&gt;I have access to a Google Calendar, that contains the absence of all my colleagues as full day events.
 I work with a mostly remote team, and sometimes it&amp;rsquo;s useful to know when will my teammates leave for vacation,
@@ -67,75 +62,61 @@ even if they don&amp;rsquo;t tell me many days in advance.&lt;/p&gt;
 &lt;p&gt;I wrote a simple script, to look through the events every monday and filter the ones I&amp;rsquo;m interested in,
 then send me an email report.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Deploy With Github Actions</title>
       <link>https://budavariam.github.io/posts/2021/05/17/deploy-with-github-actions/</link>
       <pubDate>Mon, 17 May 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/05/17/deploy-with-github-actions/</guid>
       <description>&lt;p&gt;Recently I tried Github actions to deploy some of my static sites, and I&amp;rsquo;ve been quite happy with its capabilities.
 Let me share my configs for different kinds of setups.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Reveal.js CLI</title>
       <link>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</link>
       <pubDate>Thu, 17 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</guid>
       <description>&lt;p&gt;Ever since I wrote about &lt;a href=&#34;https://budavariam.github.io/posts/2020/06/01/markdown-slideshow/&#34;&gt;VSCode Reveal&lt;/a&gt;,
 I wanted to have a command-line interface to generate the same output.
 I loved that well-configured behavior and did not want to start from scratch. Finally, I had the time to do it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Advent Of Code</title>
       <link>https://budavariam.github.io/posts/2020/12/01/advent-of-code/</link>
       <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/01/advent-of-code/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s the time of the year when many people start to countdown with their advent calendars.
 For coders, there is a special kind of calendar
 that keeps us busy and help us prepare for the celebration.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>React CSSTransition appear animation with in=false and without unmountOnExit</title>
       <link>https://budavariam.github.io/posts/2020/06/18/react-csstransition-appear-animation-with-infalse-and-without-unmountonexit/</link>
       <pubDate>Thu, 18 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/18/react-csstransition-appear-animation-with-infalse-and-without-unmountonexit/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;http://reactcommunity.org/react-transition-group/css-transition&#34;&gt;React Transition group&lt;/a&gt; is a great library for animations in react.
 I want to share my experience on how to have an appear animation on components that are mounted with an &lt;code&gt;in={false}&lt;/code&gt; property.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>First MakeoverMonday submission</title>
       <link>https://budavariam.github.io/posts/2020/06/08/first-makeovermonday-submission/</link>
       <pubDate>Mon, 08 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/08/first-makeovermonday-submission/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve started to learn how to create Visualizations with Tableau for a few weeks now. Today I&amp;rsquo;ve submitted my solution to the recent &lt;a href=&#34;https://www.makeovermonday.co.uk/data/&#34;&gt;MakeoverMonday&lt;/a&gt; challenge (2020 #23).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Iframe zoom</title>
       <link>https://budavariam.github.io/posts/2020/05/11/iframe-zoom/</link>
       <pubDate>Mon, 11 May 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/05/11/iframe-zoom/</guid>
       <description>&lt;p&gt;I need to set the zoom factor in an iframe.
 I knew exactly how much space should the embedded content fit into.
 And the scale needs to be adjustable.
 Here&amp;rsquo;s how I&amp;rsquo;d do it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Groom merge request</title>
       <link>https://budavariam.github.io/posts/2019/04/25/groom-merge-request/</link>
       <pubDate>Thu, 25 Apr 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2019/04/25/groom-merge-request/</guid>
       <description>&lt;p&gt;Imagine you want to &lt;strong&gt;submit a huge merge request&lt;/strong&gt; (&lt;em&gt;gitlab terminology&lt;/em&gt;),
 that has many changes from a bunch of commits.
@@ -145,6 +126,5 @@ There are a lot of small changes. You don&amp;rsquo;t want to type their reverse
 You want to keep the commits, not squash them together in the end.
 &lt;strong&gt;What would you do?&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

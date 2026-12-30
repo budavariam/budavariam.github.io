@@ -1,54 +1,52 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>docker on Mátyás Budavári</title>
+    <title>Docker on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/docker/</link>
-    <description>Recent content in docker on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Docker on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 14 Dec 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/docker/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 14 Dec 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/docker/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Log4Shell Check</title>
       <link>https://budavariam.github.io/posts/2021/12/14/log4shell-check/</link>
       <pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/12/14/log4shell-check/</guid>
       <description>&lt;p&gt;Unless you were under a rock for the past couple of days, I assume you&amp;rsquo;ve heard about log4shell.
 The &lt;a href=&#34;https://en.wikipedia.org/wiki/Arbitrary_code_execution&#34;&gt;RCE&lt;/a&gt; exploit of the popular Java logging module &lt;a href=&#34;https://logging.apache.org/log4j/2.x/&#34;&gt;log4j&lt;/a&gt;, that caused havoc all over the internet.
 I haven&amp;rsquo;t worked with Java for years, but I&amp;rsquo;m curious if my projects are vulnerable to this exploit. Let&amp;rsquo;s find out.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Strava Activities With Plotly</title>
       <link>https://budavariam.github.io/posts/2021/04/08/strava-activities-with-plotly/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/04/08/strava-activities-with-plotly/</guid>
       <description>&lt;p&gt;I started to run on a weekly basis in last August, I&amp;rsquo;m fascinated with the data I can collect from each run.
 I&amp;rsquo;ve been using Strava ever since.
 While I was preparing for my &lt;a href=&#34;https://budavariam.github.io/posts/2021/04/05/plotly-dash-development-tips/&#34;&gt;previous post about plotly-dash&lt;/a&gt;,
 I decided to dust off my knowledge by creating a simple app to visualize my heartrate data in different activities.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Postgres External Python Call</title>
       <link>https://budavariam.github.io/posts/2021/01/05/postgres-external-python-call/</link>
       <pubDate>Tue, 05 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/05/postgres-external-python-call/</guid>
       <description>&lt;p&gt;After &lt;a href=&#34;https://budavariam.github.io/posts/2020/12/30/external-function-from-snowflake/&#34;&gt;experiencing the awesomeness&lt;/a&gt;
 of External Calls in Snowflake
 I decided to look into the possibilities of running external snippets from Postgres.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>ELK adventures</title>
       <link>https://budavariam.github.io/posts/2020/01/18/elk-adventures/</link>
       <pubDate>Sat, 18 Jan 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/01/18/elk-adventures/</guid>
       <description>&lt;p&gt;I have an application that logs a lot, and during development I got tired of looking through the command line for the error logs, that were hidden by other logs (that were also necessary). So I looked around what is the preferred way of handling logs nowadays.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,51 +1,49 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>hugo on Mátyás Budavári</title>
+    <title>Hugo on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/hugo/</link>
-    <description>Recent content in hugo on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Hugo on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 14 Jul 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 14 Jul 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hugo Development Tips</title>
       <link>https://budavariam.github.io/posts/2022/07/14/hugo-development-tips/</link>
       <pubDate>Thu, 14 Jul 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/07/14/hugo-development-tips/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve &lt;a href=&#34;https://budavariam.github.io/posts/2021/03/02/new-blog-engine/&#34;&gt;moved my blog content build to hugo&lt;/a&gt; more than a year ago, but I still forget how to achieve some basic things in &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; or where to find them in the docs. I&amp;rsquo;ve put together this cheatsheet to help me later on. I hope it&amp;rsquo;ll benefit you as well.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Sticky Table Of Contents Navigation in Hugo</title>
       <link>https://budavariam.github.io/posts/2022/06/10/sticky-table-of-contents-navigation-in-hugo/</link>
       <pubDate>Fri, 10 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/06/10/sticky-table-of-contents-navigation-in-hugo/</guid>
       <description>&lt;p&gt;Nowadays it&amp;rsquo;s pretty common to have the Table Of Contents on the side, that follows the user&amp;rsquo;s scrolling. I&amp;rsquo;ve decided to see what it takes to add it to my Hugo blog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Deploy With Github Actions</title>
       <link>https://budavariam.github.io/posts/2021/05/17/deploy-with-github-actions/</link>
       <pubDate>Mon, 17 May 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/05/17/deploy-with-github-actions/</guid>
       <description>&lt;p&gt;Recently I tried Github actions to deploy some of my static sites, and I&amp;rsquo;ve been quite happy with its capabilities.
 Let me share my configs for different kinds of setups.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>New Blog Engine</title>
       <link>https://budavariam.github.io/posts/2021/03/02/new-blog-engine/</link>
       <pubDate>Tue, 02 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/03/02/new-blog-engine/</guid>
       <description>&lt;p&gt;A few weeks ago I came across a post about recommended static site generators.
 I decided to reevaluate my previous choice for a blog engine.
 I&amp;rsquo;ve used &lt;a href=&#34;https://jekyllrb.com/&#34;&gt;Jekyll&lt;/a&gt; and
 &lt;a href=&#34;https://www.gatsbyjs.com/&#34;&gt;Gatsby.js&lt;/a&gt; before, now I wanted something new.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

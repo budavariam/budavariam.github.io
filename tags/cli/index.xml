@@ -1,68 +1,64 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>cli on Mátyás Budavári</title>
+    <title>Cli on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/cli/</link>
-    <description>Recent content in cli on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Cli on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 16 May 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/cli/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 16 May 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/cli/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mermaid Diagrams</title>
       <link>https://budavariam.github.io/posts/2022/05/16/mermaid-diagrams/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/05/16/mermaid-diagrams/</guid>
       <description>&lt;p&gt;A picture is worth a thousand words. It&amp;rsquo;s easier to explain the architecture and data flows with diagrams, than with lengthy paragraps.&lt;/p&gt;
 &lt;p&gt;Developers like to stick to their text editors.
 &lt;a href=&#34;https://mermaid-js.github.io/mermaid/&#34;&gt;Mermaid&lt;/a&gt; lets them create flowcharts, sequence diagrams, pie charts and many more diagrams in a declarative way.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Process *nix pipe with a script</title>
       <link>https://budavariam.github.io/posts/2022/01/02/process-nix-pipe-with-a-script/</link>
       <pubDate>Sun, 02 Jan 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/01/02/process-nix-pipe-with-a-script/</guid>
       <description>&lt;p&gt;I came across situations in the past where I needed to modify a pipe just slightly.
 I immediately knew how to do it imperatively but could not develop a feasible chain of *nix utilities in a reasonable time.&lt;/p&gt;
 &lt;p&gt;Here&amp;rsquo;s where my knowledge of a scripting language comes in handy.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Clipboard Goodies For Productivity</title>
       <link>https://budavariam.github.io/posts/2021/01/20/clipboard-goodies-for-productivity/</link>
       <pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/20/clipboard-goodies-for-productivity/</guid>
       <description>&lt;p&gt;Have you ever typed ctrl-c instead of ctrl-v and had to recopy again?
 Have you ever needed to copy and paste multiple entries at once from a page causing you to switch back and forth?
 Have you ever needed to copy the output of a program running in the terminal?
 I did, and got fed up with them almost 5 years ago, I&amp;rsquo;ll show you how you can eliminate these problems.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Reveal.js CLI</title>
       <link>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</link>
       <pubDate>Thu, 17 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</guid>
       <description>&lt;p&gt;Ever since I wrote about &lt;a href=&#34;https://budavariam.github.io/posts/2020/06/01/markdown-slideshow/&#34;&gt;VSCode Reveal&lt;/a&gt;,
 I wanted to have a command-line interface to generate the same output.
 I loved that well-configured behavior and did not want to start from scratch. Finally, I had the time to do it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Supercharge your command line</title>
       <link>https://budavariam.github.io/posts/2020/04/27/supercharge-your-command-line/</link>
       <pubDate>Mon, 27 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/04/27/supercharge-your-command-line/</guid>
       <description>&lt;p&gt;The commmand line can be your best friend during development, if you take some time to get to know its capabilities.
 But even if you know what it can help you with, you can still extend it.
 I&amp;rsquo;d like to introduce you some of my favourite tools, &lt;code&gt;fzf&lt;/code&gt;, and &lt;code&gt;oh-my-zsh&lt;/code&gt;.
 By the end of this post I hope you&amp;rsquo;ll see how well they can work together with you.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

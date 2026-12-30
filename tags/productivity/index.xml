@@ -1,27 +1,30 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>productivity on Mátyás Budavári</title>
+    <title>Productivity on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/productivity/</link>
-    <description>Recent content in productivity on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Productivity on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 15 Jan 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/productivity/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 15 Jan 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/productivity/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Microjournaling With Obsidian</title>
       <link>https://budavariam.github.io/posts/2023/01/15/microjournaling-with-obsidian/</link>
       <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/01/15/microjournaling-with-obsidian/</guid>
       <description>&lt;p&gt;This week I listened to the Art of Manliness podcast ep. &lt;a href=&#34;https://www.artofmanliness.com/character/habits/7-journaling-techniques-that-can-change-your-life/&#34;&gt;#867&lt;/a&gt; about journaling techniques that could change your life.&lt;/p&gt;
 &lt;p&gt;It really resonated with me, and got me thinking about doing something about my bad habits and stepping on the path I&amp;rsquo;d like to walk.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Keep Your Configs Safe</title>
       <link>https://budavariam.github.io/posts/2021/03/06/keep-your-configs-safe/</link>
       <pubDate>Sat, 06 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/03/06/keep-your-configs-safe/</guid>
       <description>&lt;p&gt;A few years ago I switched between a few machines on a daily basis,
 and tweaked my environments constantly.
@@ -30,12 +33,10 @@ every time I changed configs or aliases in any of them.
 I figured this has got to be easier somehow,
 and found the hidden world of dotfiles.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Think Outside The Box</title>
       <link>https://budavariam.github.io/posts/2021/02/27/think-outside-the-box/</link>
       <pubDate>Sat, 27 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/02/27/think-outside-the-box/</guid>
       <description>&lt;p&gt;In the past few days I&amp;rsquo;ve been working in manual mode on multiple linux boxes simultaneously.
 I have to follow logs, modify configurations and kill/start applications all at once.
@@ -43,30 +44,25 @@ I got confused pretty fast of what server am I connected to in a certain console
 On top of that my ISP had a huge traffic hit these days, and my VPN connection dropped constantly.
 I dusted off my knowledge about some tools that boosted my productivity.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Light Up My Mission Control</title>
       <link>https://budavariam.github.io/posts/2021/01/27/light-up-my-mission-control/</link>
       <pubDate>Wed, 27 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/27/light-up-my-mission-control/</guid>
       <description>&lt;p&gt;I&amp;rsquo;m currently following the trends with my dev setup.
 I use dark theme in almost all of my tools.
-That make my &lt;a href=&#34;https://en.wikipedia.org/wiki/Mission_Control_(macOS)&#34;&gt;Mission Control&lt;/a&gt; a monochrome mess.
+That make my &lt;a href=&#34;https://en.wikipedia.org/wiki/Mission_Control_%28macOS%29&#34;&gt;Mission Control&lt;/a&gt; a monochrome mess.
 Most of my tools have theming options, so a few months ago I decided to light things up.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Clipboard Goodies For Productivity</title>
       <link>https://budavariam.github.io/posts/2021/01/20/clipboard-goodies-for-productivity/</link>
       <pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/20/clipboard-goodies-for-productivity/</guid>
       <description>&lt;p&gt;Have you ever typed ctrl-c instead of ctrl-v and had to recopy again?
 Have you ever needed to copy and paste multiple entries at once from a page causing you to switch back and forth?
 Have you ever needed to copy the output of a program running in the terminal?
 I did, and got fed up with them almost 5 years ago, I&amp;rsquo;ll show you how you can eliminate these problems.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

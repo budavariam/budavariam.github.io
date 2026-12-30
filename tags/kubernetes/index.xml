@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>kubernetes on Mátyás Budavári</title>
+    <title>Kubernetes on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/kubernetes/</link>
-    <description>Recent content in kubernetes on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Kubernetes on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Nov 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/kubernetes/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Nov 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/kubernetes/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Getting Started With Kubernetes</title>
       <link>https://budavariam.github.io/posts/2022/11/19/getting-started-with-kubernetes/</link>
       <pubDate>Sat, 19 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/11/19/getting-started-with-kubernetes/</guid>
       <description>&lt;p&gt;So you&amp;rsquo;ve joined a new project as a developer, and that project uses Kubernetes.
 Everyone around you uses terms like &lt;code&gt;pods&lt;/code&gt;, &lt;code&gt;deployments&lt;/code&gt; and &lt;code&gt;configmaps&lt;/code&gt; and you don&amp;rsquo;t really know what they mean.
 Let me help you get started.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,32 +1,34 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>mssql on Mátyás Budavári</title>
+    <title>Mssql on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/mssql/</link>
-    <description>Recent content in mssql on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Mssql on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 20 Nov 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/mssql/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 20 Nov 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/mssql/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>MSSQL Server Adventures</title>
       <link>https://budavariam.github.io/posts/2021/11/20/mssql-server-adventures/</link>
       <pubDate>Sat, 20 Nov 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/11/20/mssql-server-adventures/</guid>
       <description>&lt;p&gt;As I wrote in my &lt;a href=&#34;../../../../2021/09/29/mssql-server-basics/&#34;&gt;last&lt;/a&gt; post, I&amp;rsquo;ve been working closely with Microsoft SQL server for a while now.
 Since then I&amp;rsquo;ve found some more tricks that made my life easier.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>MSSQL Server Basics</title>
       <link>https://budavariam.github.io/posts/2021/09/29/mssql-server-basics/</link>
       <pubDate>Wed, 29 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/09/29/mssql-server-basics/</guid>
       <description>&lt;p&gt;In the past couple of weeks I&amp;rsquo;ve started to work with Microsoft SQL Server.
 I have a pretty good founation of SQL from high school, but I&amp;rsquo;ve only used PostgreSQL so far in my carreer.
 I collect the snippets I found to be the most useful ones that helped me getting started.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

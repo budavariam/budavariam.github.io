@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>grep on Mátyás Budavári</title>
+    <title>Grep on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/grep/</link>
-    <description>Recent content in grep on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Grep on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 18 Feb 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/grep/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 18 Feb 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/grep/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Grep Sed AWK Filters</title>
       <link>https://budavariam.github.io/posts/2021/02/18/grep-sed-awk-filters/</link>
       <pubDate>Thu, 18 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/02/18/grep-sed-awk-filters/</guid>
       <description>&lt;p&gt;I usually work with *nix systems, and I process text all the time.
 This consists of CLI tool output, config file modifications and log files scanning.
 These utilities make it easy to search and manipulate plaintext data.
 I think they&amp;rsquo;re an essential part of any developer&amp;rsquo;s toolbox.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

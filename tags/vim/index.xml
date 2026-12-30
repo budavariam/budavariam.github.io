@@ -1,17 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>vim on Mátyás Budavári</title>
+    <title>Vim on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/vim/</link>
-    <description>Recent content in vim on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Vim on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 13 Mar 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/vim/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 13 Mar 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/vim/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Vim</title>
       <link>https://budavariam.github.io/posts/2021/03/13/vim/</link>
       <pubDate>Sat, 13 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/03/13/vim/</guid>
       <description>&lt;p&gt;My first memory with vim is in early 2010s, I was just learning git, and I messed up my repo badly,
 a colleague came to help, he told me seemingly random sequence of characters to type,
@@ -19,6 +24,5 @@ and suddenly everything went back to normal. Git&amp;rsquo;s default editor was 
 We might have just fixed it in an other way, but still it felt powerful.
 Later on I saw vim books at the operators&amp;rsquo; desks, and I got really curious of what it is and how can it help my daily work.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

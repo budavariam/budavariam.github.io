@@ -1,21 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>esp32 on Mátyás Budavári</title>
+    <title>Esp32 on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/esp32/</link>
-    <description>Recent content in esp32 on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Esp32 on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 03 Aug 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/esp32/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 03 Aug 2024 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/esp32/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>August Starschema Hackathon</title>
       <link>https://budavariam.github.io/posts/2024/08/03/august-starschema-hackathon/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2024/08/03/august-starschema-hackathon/</guid>
-      <description>Today was a moved working day because Hungarian national holiday 20th of August is going to be a Tuesday, and we won&amp;rsquo;t work on Monday. In our company if it&amp;rsquo;s a Saturday working day it most likely means that there is a hackathon!
-This time I haven&amp;rsquo;t found a project beforehand that I could fully align with, and the one I considered joining already had a bunch of people. This time I wanted to create something, and learn new stuff.</description>
+      <description>&lt;p&gt;Today was a moved working day because Hungarian national holiday 20th of August is going to be a Tuesday,
+and we won&amp;rsquo;t work on Monday.
+In our company if it&amp;rsquo;s a Saturday working day it most likely means that there is a hackathon!&lt;/p&gt;
+&lt;p&gt;This time I haven&amp;rsquo;t found a project beforehand that I could fully align with,
+and the one I considered joining already had a bunch of people.
+This time I wanted to create something, and learn new stuff.
+In the morning I packed a bunch of microcontrollers, sensors, displays in hopes that I could tinker with them,
+and explore it together with someone.
+After orientation, I met a colleague who was planning on working alone on an open source project related to robotics,
+it was a match made in heaven.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

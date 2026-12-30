@@ -1,29 +1,32 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on Mátyás Budavári</title>
     <link>https://budavariam.github.io/posts/</link>
     <description>Recent content in Posts on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 04 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 04 Feb 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Gitting Started</title>
       <link>https://budavariam.github.io/posts/2026/02/04/gitting-started/</link>
       <pubDate>Wed, 04 Feb 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2026/02/04/gitting-started/</guid>
       <description>&lt;p&gt;I did not learn git until I started working professionally. In the university we learned about SVN.
 We did not really use branches, wee followed trunk based development in all of the group projects.
 At my second job I had to get into git quickly. It was overwhelming at first, but luckily I had patient mentors,
 who answered my questions with enthusiasm, and taught me best practices that I still carry with me.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2026 aka Challenge Day</title>
       <link>https://budavariam.github.io/posts/2026/01/10/starschema-hackathon-2026-aka-challenge-day/</link>
       <pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2026/01/10/starschema-hackathon-2026-aka-challenge-day/</guid>
       <description>&lt;p&gt;Today was another working Saturday, swapped from January 2nd. Instead of a
 regular hackathon, we got to choose from different activities. My main goal
@@ -31,205 +34,173 @@ was simple: make my plotter work. After &lt;a href=&#34;https://budavariam.githu
 earlier hackathon&lt;/a&gt;, I was
 determined to finally see it draw.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Prompting My Way Through 3D Models</title>
       <link>https://budavariam.github.io/posts/2025/12/13/prompting-my-way-through-3d-models/</link>
       <pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2025/12/13/prompting-my-way-through-3d-models/</guid>
       <description>&lt;p&gt;Another working Saturday means another chance to work on something outside of daily work.
 This time I decided to do a solo hackathon to learn prompt engineering through creating 3D models.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2025</title>
       <link>https://budavariam.github.io/posts/2025/10/29/starschema-hackathon-2025/</link>
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2025/10/29/starschema-hackathon-2025/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s been a while since I wrote a post. Last weekend was a typical bridge
 workday, when the company usually gives an option to work on something mind
 blowing and fun.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Boost Developer Workflow</title>
       <link>https://budavariam.github.io/posts/2025/01/15/boost-developer-workflow/</link>
       <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2025/01/15/boost-developer-workflow/</guid>
       <description>&lt;p&gt;I found a tiling window manager and AI companion in iTerm2.
 It&amp;rsquo;s been a while since I wrote a post.
 In the past few days I stumbled upon a few fascinating things that
 I&amp;rsquo;ve been waiting for for a while now and I wanted to share it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>August Starschema Hackathon</title>
       <link>https://budavariam.github.io/posts/2024/08/03/august-starschema-hackathon/</link>
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2024/08/03/august-starschema-hackathon/</guid>
-      <description>Today was a moved working day because Hungarian national holiday 20th of August is going to be a Tuesday, and we won&amp;rsquo;t work on Monday. In our company if it&amp;rsquo;s a Saturday working day it most likely means that there is a hackathon!
-This time I haven&amp;rsquo;t found a project beforehand that I could fully align with, and the one I considered joining already had a bunch of people. This time I wanted to create something, and learn new stuff.</description>
+      <description>&lt;p&gt;Today was a moved working day because Hungarian national holiday 20th of August is going to be a Tuesday,
+and we won&amp;rsquo;t work on Monday.
+In our company if it&amp;rsquo;s a Saturday working day it most likely means that there is a hackathon!&lt;/p&gt;
+&lt;p&gt;This time I haven&amp;rsquo;t found a project beforehand that I could fully align with,
+and the one I considered joining already had a bunch of people.
+This time I wanted to create something, and learn new stuff.
+In the morning I packed a bunch of microcontrollers, sensors, displays in hopes that I could tinker with them,
+and explore it together with someone.
+After orientation, I met a colleague who was planning on working alone on an open source project related to robotics,
+it was a match made in heaven.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Online Training Course Tools</title>
       <link>https://budavariam.github.io/posts/2024/05/30/online-training-course-tools/</link>
       <pubDate>Thu, 30 May 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2024/05/30/online-training-course-tools/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s time of the year that I&amp;rsquo;m preparing to share my knowledge arcoss the company.
 I tend to forget the goodies that worked for me I&amp;rsquo;ll collect them here to simplify my workflow.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2023</title>
       <link>https://budavariam.github.io/posts/2023/11/29/oitm-2023/</link>
       <pubDate>Wed, 29 Nov 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/11/29/oitm-2023/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://megmerettetes.hu/archivum/vi-orszagos-it-megmerettetes/&#34;&gt;7th OITM&lt;/a&gt; has just finished for me.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary, sponsored by large tech companies held in November for 7 rounds.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Moving To A New Machine</title>
       <link>https://budavariam.github.io/posts/2023/04/08/moving-to-a-new-machine/</link>
       <pubDate>Sat, 08 Apr 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/04/08/moving-to-a-new-machine/</guid>
       <description>&lt;p&gt;I like to set up certain things when I move to a new machine.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>VSCode Build With Multiple Commands</title>
       <link>https://budavariam.github.io/posts/2023/03/13/vscode-build-with-multiple-commands/</link>
       <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/03/13/vscode-build-with-multiple-commands/</guid>
       <description>&lt;p&gt;In the past few weeks, I became familiar with &lt;a href=&#34;https://lit.dev/&#34;&gt;LitElement&lt;/a&gt;.
 I love the &lt;a href=&#34;https://lit.dev/docs/tools/starter-kits/&#34;&gt;starter kit&lt;/a&gt;, but I hate to start up the manual build tasks.
 Nowadays, I work with VSCode a lot, so I tried to devise a convenient vendor locked-in solution for a change.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Organizing Project Scripts</title>
       <link>https://budavariam.github.io/posts/2023/03/06/organizing-project-scripts/</link>
       <pubDate>Mon, 06 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/03/06/organizing-project-scripts/</guid>
       <description>&lt;p&gt;Working on a project often comes with many different scripts.
 When I switch between projects and languages sometimes I found it tiring having to figure out what buld tool I&amp;rsquo;m using an how to execute those scripts that are lying around. I&amp;rsquo;m looking for a unified solution.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Microjournaling With Obsidian</title>
       <link>https://budavariam.github.io/posts/2023/01/15/microjournaling-with-obsidian/</link>
       <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/01/15/microjournaling-with-obsidian/</guid>
       <description>&lt;p&gt;This week I listened to the Art of Manliness podcast ep. &lt;a href=&#34;https://www.artofmanliness.com/character/habits/7-journaling-techniques-that-can-change-your-life/&#34;&gt;#867&lt;/a&gt; about journaling techniques that could change your life.&lt;/p&gt;
 &lt;p&gt;It really resonated with me, and got me thinking about doing something about my bad habits and stepping on the path I&amp;rsquo;d like to walk.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Manager Readme</title>
       <link>https://budavariam.github.io/posts/2023/01/03/manager-readme/</link>
       <pubDate>Tue, 03 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/01/03/manager-readme/</guid>
       <description>&lt;p&gt;As the new year approached, I wanted to write a Team Leader manifesto or a document to catch how it feels to be a team leader after one year.
 To summarize what I learned or to help new team leaders with what to expect.&lt;/p&gt;
 &lt;p&gt;I found this Manager Readme format and wanted to try it out.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2022</title>
       <link>https://budavariam.github.io/posts/2022/11/29/oitm-2022/</link>
       <pubDate>Tue, 29 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/11/29/oitm-2022/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://megmerettetes.hu/archivum/vi-orszagos-it-megmerettetes/&#34;&gt;6th OITM&lt;/a&gt; has just finished for me.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary, sponsored by large tech companies held in November for 7 rounds.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Getting Started With Kubernetes</title>
       <link>https://budavariam.github.io/posts/2022/11/19/getting-started-with-kubernetes/</link>
       <pubDate>Sat, 19 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/11/19/getting-started-with-kubernetes/</guid>
       <description>&lt;p&gt;So you&amp;rsquo;ve joined a new project as a developer, and that project uses Kubernetes.
 Everyone around you uses terms like &lt;code&gt;pods&lt;/code&gt;, &lt;code&gt;deployments&lt;/code&gt; and &lt;code&gt;configmaps&lt;/code&gt; and you don&amp;rsquo;t really know what they mean.
 Let me help you get started.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2022 (again!)</title>
       <link>https://budavariam.github.io/posts/2022/10/15/starschema-hackathon-2022-again/</link>
       <pubDate>Sat, 15 Oct 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/10/15/starschema-hackathon-2022-again/</guid>
       <description>&lt;p&gt;Luckily this year had another transferred working day, and the tradition continues: our company gifted us with an opportunity to work on some fun projects in this Saturday working day.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Hugo Development Tips</title>
       <link>https://budavariam.github.io/posts/2022/07/14/hugo-development-tips/</link>
       <pubDate>Thu, 14 Jul 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/07/14/hugo-development-tips/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve &lt;a href=&#34;https://budavariam.github.io/posts/2021/03/02/new-blog-engine/&#34;&gt;moved my blog content build to hugo&lt;/a&gt; more than a year ago, but I still forget how to achieve some basic things in &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; or where to find them in the docs. I&amp;rsquo;ve put together this cheatsheet to help me later on. I hope it&amp;rsquo;ll benefit you as well.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Save Disk Space with pnpm</title>
       <link>https://budavariam.github.io/posts/2022/06/15/save-disk-space-with-pnpm/</link>
       <pubDate>Wed, 15 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/06/15/save-disk-space-with-pnpm/</guid>
       <description>&lt;p&gt;I like to write my projects in JavaScript.
 Since I don&amp;rsquo;t have time to juggle between all of them, it&amp;rsquo;s inevitable that they&amp;rsquo;re abandoned after a while and left as they were last touched for eternity.
 I bet this story feels familiar.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Sticky Table Of Contents Navigation in Hugo</title>
       <link>https://budavariam.github.io/posts/2022/06/10/sticky-table-of-contents-navigation-in-hugo/</link>
       <pubDate>Fri, 10 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/06/10/sticky-table-of-contents-navigation-in-hugo/</guid>
       <description>&lt;p&gt;Nowadays it&amp;rsquo;s pretty common to have the Table Of Contents on the side, that follows the user&amp;rsquo;s scrolling. I&amp;rsquo;ve decided to see what it takes to add it to my Hugo blog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>AdSense Experiments</title>
       <link>https://budavariam.github.io/posts/2022/06/09/adsense-experiments/</link>
       <pubDate>Thu, 09 Jun 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/06/09/adsense-experiments/</guid>
       <description>&lt;p&gt;I just started to get to know how ads work, I&amp;rsquo;m going to experiment with the different capabilities of Google AdSense and how it can be connected with Google Analytics.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Mermaid Diagrams</title>
       <link>https://budavariam.github.io/posts/2022/05/16/mermaid-diagrams/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/05/16/mermaid-diagrams/</guid>
       <description>&lt;p&gt;A picture is worth a thousand words. It&amp;rsquo;s easier to explain the architecture and data flows with diagrams, than with lengthy paragraps.&lt;/p&gt;
 &lt;p&gt;Developers like to stick to their text editors.
 &lt;a href=&#34;https://mermaid-js.github.io/mermaid/&#34;&gt;Mermaid&lt;/a&gt; lets them create flowcharts, sequence diagrams, pie charts and many more diagrams in a declarative way.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Organization Specific Git Config</title>
       <link>https://budavariam.github.io/posts/2022/04/04/organization-specific-git-config/</link>
       <pubDate>Mon, 04 Apr 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/04/04/organization-specific-git-config/</guid>
       <description>&lt;p&gt;I often need to present myself differently in git per project.
 When I work on a client&amp;rsquo;s own github, and they provide me an email address,
@@ -237,104 +208,84 @@ it&amp;rsquo;s more professional, &lt;em&gt;and most of the time a requirement&l
 Git, by default lets me specify configuration globally, or per repository.
 However, with a little trick I can set it on any abstraction level I need.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2022</title>
       <link>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</link>
       <pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/26/starschema-hackathon-2022/</guid>
       <description>&lt;p&gt;New Year, new transferred working day. Luckily we had the opportunity to do something fun in a Saturday instead of just extending our work week. So we had another Hackathon! 🎉&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>CSS Battle Showcase</title>
       <link>https://budavariam.github.io/posts/2022/03/14/css-battle-showcase/</link>
       <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/14/css-battle-showcase/</guid>
       <description>&lt;p&gt;I came across &lt;a href=&#34;https://cssbattle.dev&#34;&gt;CSS Battle&lt;/a&gt; last year. I tried code golfs before, but this is a whole new level.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Keep Your Github Contribution History</title>
       <link>https://budavariam.github.io/posts/2022/03/13/keep-your-github-contribution-history/</link>
       <pubDate>Sun, 13 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/03/13/keep-your-github-contribution-history/</guid>
       <description>&lt;p&gt;Have you ever been in a situation where you work for a few repositories over a prolonged time, and all of a sudden, you&amp;rsquo;re notified that you&amp;rsquo;ll no longer have access to these repos in a few weeks?&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Process *nix pipe with a script</title>
       <link>https://budavariam.github.io/posts/2022/01/02/process-nix-pipe-with-a-script/</link>
       <pubDate>Sun, 02 Jan 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/01/02/process-nix-pipe-with-a-script/</guid>
       <description>&lt;p&gt;I came across situations in the past where I needed to modify a pipe just slightly.
 I immediately knew how to do it imperatively but could not develop a feasible chain of *nix utilities in a reasonable time.&lt;/p&gt;
 &lt;p&gt;Here&amp;rsquo;s where my knowledge of a scripting language comes in handy.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2021</title>
       <link>https://budavariam.github.io/posts/2021/12/15/oitm-2021/</link>
       <pubDate>Wed, 15 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/12/15/oitm-2021/</guid>
       <description>&lt;p&gt;Another year has passed, and the &lt;a href=&#34;https://megmerettetes.hu/archivum/v-oitm/&#34;&gt;5th OITM&lt;/a&gt; has finished.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary,  sponsored by large tech companies.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Log4Shell Check</title>
       <link>https://budavariam.github.io/posts/2021/12/14/log4shell-check/</link>
       <pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/12/14/log4shell-check/</guid>
       <description>&lt;p&gt;Unless you were under a rock for the past couple of days, I assume you&amp;rsquo;ve heard about log4shell.
 The &lt;a href=&#34;https://en.wikipedia.org/wiki/Arbitrary_code_execution&#34;&gt;RCE&lt;/a&gt; exploit of the popular Java logging module &lt;a href=&#34;https://logging.apache.org/log4j/2.x/&#34;&gt;log4j&lt;/a&gt;, that caused havoc all over the internet.
 I haven&amp;rsquo;t worked with Java for years, but I&amp;rsquo;m curious if my projects are vulnerable to this exploit. Let&amp;rsquo;s find out.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Starschema Hackathon 2021</title>
       <link>https://budavariam.github.io/posts/2021/12/12/starschema-hackathon-2021/</link>
       <pubDate>Sun, 12 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/12/12/starschema-hackathon-2021/</guid>
       <description>&lt;p&gt;In Hungary, around the end of the year, we usually have some mandatory transferred workdays,
 when we have to work on Saturdays instead of the days around holidays.
 It&amp;rsquo;s not unusual for companies to let their workers spend their time in a more fun way,
 that&amp;rsquo;s what we did with an optional hackathon.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>MSSQL Server Adventures</title>
       <link>https://budavariam.github.io/posts/2021/11/20/mssql-server-adventures/</link>
       <pubDate>Sat, 20 Nov 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/11/20/mssql-server-adventures/</guid>
       <description>&lt;p&gt;As I wrote in my &lt;a href=&#34;../../../../2021/09/29/mssql-server-basics/&#34;&gt;last&lt;/a&gt; post, I&amp;rsquo;ve been working closely with Microsoft SQL server for a while now.
 Since then I&amp;rsquo;ve found some more tricks that made my life easier.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>MSSQL Server Basics</title>
       <link>https://budavariam.github.io/posts/2021/09/29/mssql-server-basics/</link>
       <pubDate>Wed, 29 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/09/29/mssql-server-basics/</guid>
       <description>&lt;p&gt;In the past couple of weeks I&amp;rsquo;ve started to work with Microsoft SQL Server.
 I have a pretty good founation of SQL from high school, but I&amp;rsquo;ve only used PostgreSQL so far in my carreer.
 I collect the snippets I found to be the most useful ones that helped me getting started.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Calendar Based Absence Reporting</title>
       <link>https://budavariam.github.io/posts/2021/09/25/calendar-based-absence-reporting/</link>
       <pubDate>Sat, 25 Sep 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/09/25/calendar-based-absence-reporting/</guid>
       <description>&lt;p&gt;I have access to a Google Calendar, that contains the absence of all my colleagues as full day events.
 I work with a mostly remote team, and sometimes it&amp;rsquo;s useful to know when will my teammates leave for vacation,
@@ -342,45 +293,37 @@ even if they don&amp;rsquo;t tell me many days in advance.&lt;/p&gt;
 &lt;p&gt;I wrote a simple script, to look through the events every monday and filter the ones I&amp;rsquo;m interested in,
 then send me an email report.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Quickly test mail sending through SMTP</title>
       <link>https://budavariam.github.io/posts/2021/08/04/quickly-test-mail-sending-through-smtp/</link>
       <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/08/04/quickly-test-mail-sending-through-smtp/</guid>
       <description>&lt;p&gt;In the past few days I&amp;rsquo;ve been working with a code where I needed to see whether the service successfully sends mails through SMTP.
 I did not want to use or set up an actual mail server locally.
 As is turns out Python has a oneliner to solve this situation.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Deploy With Github Actions</title>
       <link>https://budavariam.github.io/posts/2021/05/17/deploy-with-github-actions/</link>
       <pubDate>Mon, 17 May 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/05/17/deploy-with-github-actions/</guid>
       <description>&lt;p&gt;Recently I tried Github actions to deploy some of my static sites, and I&amp;rsquo;ve been quite happy with its capabilities.
 Let me share my configs for different kinds of setups.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Strava Activities With Plotly</title>
       <link>https://budavariam.github.io/posts/2021/04/08/strava-activities-with-plotly/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/04/08/strava-activities-with-plotly/</guid>
       <description>&lt;p&gt;I started to run on a weekly basis in last August, I&amp;rsquo;m fascinated with the data I can collect from each run.
 I&amp;rsquo;ve been using Strava ever since.
 While I was preparing for my &lt;a href=&#34;https://budavariam.github.io/posts/2021/04/05/plotly-dash-development-tips/&#34;&gt;previous post about plotly-dash&lt;/a&gt;,
 I decided to dust off my knowledge by creating a simple app to visualize my heartrate data in different activities.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Plotly Dash Development Tips</title>
       <link>https://budavariam.github.io/posts/2021/04/05/plotly-dash-development-tips/</link>
       <pubDate>Mon, 05 Apr 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/04/05/plotly-dash-development-tips/</guid>
       <description>&lt;p&gt;Last year I was working on some dash-plotly applications/dashboards.
 It was confusing at first, I learned a lot during that time, I&amp;rsquo;d like to share my gathered experience.
@@ -388,12 +331,10 @@ The docs already contain useful information, I do not wish to repeat them.
 There are many example pages in github, my goal is to collect my most visited pages here,
 so it&amp;rsquo;ll be easier to start out with development.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Vim</title>
       <link>https://budavariam.github.io/posts/2021/03/13/vim/</link>
       <pubDate>Sat, 13 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/03/13/vim/</guid>
       <description>&lt;p&gt;My first memory with vim is in early 2010s, I was just learning git, and I messed up my repo badly,
 a colleague came to help, he told me seemingly random sequence of characters to type,
@@ -401,12 +342,10 @@ and suddenly everything went back to normal. Git&amp;rsquo;s default editor was 
 We might have just fixed it in an other way, but still it felt powerful.
 Later on I saw vim books at the operators&amp;rsquo; desks, and I got really curious of what it is and how can it help my daily work.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Keep Your Configs Safe</title>
       <link>https://budavariam.github.io/posts/2021/03/06/keep-your-configs-safe/</link>
       <pubDate>Sat, 06 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/03/06/keep-your-configs-safe/</guid>
       <description>&lt;p&gt;A few years ago I switched between a few machines on a daily basis,
 and tweaked my environments constantly.
@@ -415,24 +354,20 @@ every time I changed configs or aliases in any of them.
 I figured this has got to be easier somehow,
 and found the hidden world of dotfiles.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>New Blog Engine</title>
       <link>https://budavariam.github.io/posts/2021/03/02/new-blog-engine/</link>
       <pubDate>Tue, 02 Mar 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/03/02/new-blog-engine/</guid>
       <description>&lt;p&gt;A few weeks ago I came across a post about recommended static site generators.
 I decided to reevaluate my previous choice for a blog engine.
 I&amp;rsquo;ve used &lt;a href=&#34;https://jekyllrb.com/&#34;&gt;Jekyll&lt;/a&gt; and
 &lt;a href=&#34;https://www.gatsbyjs.com/&#34;&gt;Gatsby.js&lt;/a&gt; before, now I wanted something new.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Think Outside The Box</title>
       <link>https://budavariam.github.io/posts/2021/02/27/think-outside-the-box/</link>
       <pubDate>Sat, 27 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/02/27/think-outside-the-box/</guid>
       <description>&lt;p&gt;In the past few days I&amp;rsquo;ve been working in manual mode on multiple linux boxes simultaneously.
 I have to follow logs, modify configurations and kill/start applications all at once.
@@ -440,144 +375,118 @@ I got confused pretty fast of what server am I connected to in a certain console
 On top of that my ISP had a huge traffic hit these days, and my VPN connection dropped constantly.
 I dusted off my knowledge about some tools that boosted my productivity.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Grep Sed AWK Filters</title>
       <link>https://budavariam.github.io/posts/2021/02/18/grep-sed-awk-filters/</link>
       <pubDate>Thu, 18 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/02/18/grep-sed-awk-filters/</guid>
       <description>&lt;p&gt;I usually work with *nix systems, and I process text all the time.
 This consists of CLI tool output, config file modifications and log files scanning.
 These utilities make it easy to search and manipulate plaintext data.
 I think they&amp;rsquo;re an essential part of any developer&amp;rsquo;s toolbox.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Light Up My Mission Control</title>
       <link>https://budavariam.github.io/posts/2021/01/27/light-up-my-mission-control/</link>
       <pubDate>Wed, 27 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/27/light-up-my-mission-control/</guid>
       <description>&lt;p&gt;I&amp;rsquo;m currently following the trends with my dev setup.
 I use dark theme in almost all of my tools.
-That make my &lt;a href=&#34;https://en.wikipedia.org/wiki/Mission_Control_(macOS)&#34;&gt;Mission Control&lt;/a&gt; a monochrome mess.
+That make my &lt;a href=&#34;https://en.wikipedia.org/wiki/Mission_Control_%28macOS%29&#34;&gt;Mission Control&lt;/a&gt; a monochrome mess.
 Most of my tools have theming options, so a few months ago I decided to light things up.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Clipboard Goodies For Productivity</title>
       <link>https://budavariam.github.io/posts/2021/01/20/clipboard-goodies-for-productivity/</link>
       <pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/20/clipboard-goodies-for-productivity/</guid>
       <description>&lt;p&gt;Have you ever typed ctrl-c instead of ctrl-v and had to recopy again?
 Have you ever needed to copy and paste multiple entries at once from a page causing you to switch back and forth?
 Have you ever needed to copy the output of a program running in the terminal?
 I did, and got fed up with them almost 5 years ago, I&amp;rsquo;ll show you how you can eliminate these problems.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Regular Expressions Are Awesome</title>
       <link>https://budavariam.github.io/posts/2021/01/18/regular-expressions-are-awesome/</link>
       <pubDate>Mon, 18 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/18/regular-expressions-are-awesome/</guid>
       <description>&lt;p&gt;From time to time I come across a rant on Twitter, that regular expressions are
 confusing and hard in general. I think if you know the basic building blocks of it,
 you&amp;rsquo;ll see how useful they are, and you can unleash its power in your daily coding life.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Node/Python Version Management</title>
-      <link>https://budavariam.github.io/posts/2021/01/11/node/python-version-management/</link>
+      <link>https://budavariam.github.io/posts/2021/01/11/node-python-version-management/</link>
       <pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://budavariam.github.io/posts/2021/01/11/node/python-version-management/</guid>
+      <guid>https://budavariam.github.io/posts/2021/01/11/node-python-version-management/</guid>
       <description>&lt;p&gt;I work with some projects that can be only used with specific versions of node/python and it&amp;rsquo;s not feasible to simply dockerize them.
 Every time I switch between these projects I&amp;rsquo;d need to reinstall different versions of node/python.
 That would be plain silly&amp;hellip; BUT there&amp;rsquo;s a better way.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Postgres External Python Call</title>
       <link>https://budavariam.github.io/posts/2021/01/05/postgres-external-python-call/</link>
       <pubDate>Tue, 05 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/05/postgres-external-python-call/</guid>
       <description>&lt;p&gt;After &lt;a href=&#34;https://budavariam.github.io/posts/2020/12/30/external-function-from-snowflake/&#34;&gt;experiencing the awesomeness&lt;/a&gt;
 of External Calls in Snowflake
 I decided to look into the possibilities of running external snippets from Postgres.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>External Function Calls From Snowflake</title>
       <link>https://budavariam.github.io/posts/2020/12/30/external-function-calls-from-snowflake/</link>
       <pubDate>Wed, 30 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/30/external-function-calls-from-snowflake/</guid>
       <description>&lt;p&gt;A few months ago at work, I wrote a simple node.js snippet to calculate route distances in &lt;a href=&#34;https://docs.mapbox.com/api/navigation/#directions&#34;&gt;Mapbox&lt;/a&gt;.
 Now I&amp;rsquo;m proud, that it&amp;rsquo;s used to demonstrate how to use Mapbox calculations from &lt;a href=&#34;https://www.snowflake.com/&#34;&gt;Snowflake&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>OITM 2020</title>
       <link>https://budavariam.github.io/posts/2020/12/18/oitm-2020/</link>
       <pubDate>Fri, 18 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/18/oitm-2020/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://megmerettetes.hu/archivum/iv-oitm/&#34;&gt;4th OITM&lt;/a&gt; has finished.
 &lt;a href=&#34;https://megmerettetes.hu/&#34;&gt;OITM&lt;/a&gt; is an IT championship in Hungary sponsored by large tech companies.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Reveal.js CLI</title>
       <link>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</link>
       <pubDate>Thu, 17 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/17/reveal.js-cli/</guid>
       <description>&lt;p&gt;Ever since I wrote about &lt;a href=&#34;https://budavariam.github.io/posts/2020/06/01/markdown-slideshow/&#34;&gt;VSCode Reveal&lt;/a&gt;,
 I wanted to have a command-line interface to generate the same output.
 I loved that well-configured behavior and did not want to start from scratch. Finally, I had the time to do it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Project Template With Cookiecutter</title>
       <link>https://budavariam.github.io/posts/2020/12/13/project-template-with-cookiecutter/</link>
       <pubDate>Sun, 13 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/13/project-template-with-cookiecutter/</guid>
       <description>&lt;p&gt;Sometimes I work on similar projects that need so little customization
 I feel like I can just copy and paste it, and tweak some variables,
 then create a new repo for it, and start to generate the content.
 Here is where project templates come into play.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Advent Of Code</title>
       <link>https://budavariam.github.io/posts/2020/12/01/advent-of-code/</link>
       <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/12/01/advent-of-code/</guid>
       <description>&lt;p&gt;It&amp;rsquo;s the time of the year when many people start to countdown with their advent calendars.
 For coders, there is a special kind of calendar
 that keeps us busy and help us prepare for the celebration.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Things I Wish I Had Known As a Junior</title>
       <link>https://budavariam.github.io/posts/2020/09/19/things-i-wish-i-had-known-as-a-junior/</link>
       <pubDate>Sat, 19 Sep 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/09/19/things-i-wish-i-had-known-as-a-junior/</guid>
       <description>&lt;p&gt;A few days ago I read a question in twitter, what is the thing that you wish you had known when you started to code.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Storybook</title>
       <link>https://budavariam.github.io/posts/2020/07/04/storybook/</link>
       <pubDate>Sat, 04 Jul 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/07/04/storybook/</guid>
       <description>&lt;p&gt;When I develop new web components I find it frustrating that I have to run the app,
 click it through until the point I find my new visual, just to see how it behaves in a real life situation.
@@ -587,43 +496,35 @@ I&amp;rsquo;ve been looking for a component preview library for React,
 that is not invasive and I do not need to change my code with extra markup to make it work,
 &lt;a href=&#34;https://storybook.js.org/&#34;&gt;Storybook&lt;/a&gt; does exactly what I was looking for.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>React CSSTransition appear animation with in=false and without unmountOnExit</title>
       <link>https://budavariam.github.io/posts/2020/06/18/react-csstransition-appear-animation-with-infalse-and-without-unmountonexit/</link>
       <pubDate>Thu, 18 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/18/react-csstransition-appear-animation-with-infalse-and-without-unmountonexit/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;http://reactcommunity.org/react-transition-group/css-transition&#34;&gt;React Transition group&lt;/a&gt; is a great library for animations in react.
 I want to share my experience on how to have an appear animation on components that are mounted with an &lt;code&gt;in={false}&lt;/code&gt; property.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Heroku</title>
       <link>https://budavariam.github.io/posts/2020/06/14/heroku/</link>
       <pubDate>Sun, 14 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/14/heroku/</guid>
       <description>&lt;p&gt;My favourite place to deploy simple hobby and experimental web applications
 is &lt;a href=&#34;https://www.heroku.com&#34;&gt;heroku&lt;/a&gt;.
 It has a free plan, and it&amp;rsquo;s pretty easy to
 &lt;a href=&#34;https://devcenter.heroku.com/categories/language-support&#34;&gt;get started&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>First MakeoverMonday submission</title>
       <link>https://budavariam.github.io/posts/2020/06/08/first-makeovermonday-submission/</link>
       <pubDate>Mon, 08 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/08/first-makeovermonday-submission/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve started to learn how to create Visualizations with Tableau for a few weeks now. Today I&amp;rsquo;ve submitted my solution to the recent &lt;a href=&#34;https://www.makeovermonday.co.uk/data/&#34;&gt;MakeoverMonday&lt;/a&gt; challenge (2020 #23).&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Markdown Slideshow</title>
       <link>https://budavariam.github.io/posts/2020/06/01/markdown-slideshow/</link>
       <pubDate>Mon, 01 Jun 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/06/01/markdown-slideshow/</guid>
       <description>&lt;p&gt;Today I&amp;rsquo;ve found an awesome library, called
 &lt;a href=&#34;https://github.com/hakimel/reveal.js&#34;&gt;reveal.js&lt;/a&gt;,
@@ -633,79 +534,65 @@ It has a
 that is intuitive to use.
 My main purpose was to create a slideshow in plaintext format, and this lib exceeded my hopes.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Iframe zoom</title>
       <link>https://budavariam.github.io/posts/2020/05/11/iframe-zoom/</link>
       <pubDate>Mon, 11 May 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/05/11/iframe-zoom/</guid>
       <description>&lt;p&gt;I need to set the zoom factor in an iframe.
 I knew exactly how much space should the embedded content fit into.
 And the scale needs to be adjustable.
 Here&amp;rsquo;s how I&amp;rsquo;d do it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Supercharge your command line</title>
       <link>https://budavariam.github.io/posts/2020/04/27/supercharge-your-command-line/</link>
       <pubDate>Mon, 27 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/04/27/supercharge-your-command-line/</guid>
       <description>&lt;p&gt;The commmand line can be your best friend during development, if you take some time to get to know its capabilities.
 But even if you know what it can help you with, you can still extend it.
 I&amp;rsquo;d like to introduce you some of my favourite tools, &lt;code&gt;fzf&lt;/code&gt;, and &lt;code&gt;oh-my-zsh&lt;/code&gt;.
 By the end of this post I hope you&amp;rsquo;ll see how well they can work together with you.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Emmet</title>
       <link>https://budavariam.github.io/posts/2020/04/12/emmet/</link>
       <pubDate>Sun, 12 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/04/12/emmet/</guid>
       <description>&lt;p&gt;In my opinion Emmet is an essential tool for web developers.
 You can code in abbreviations that you can translate into html layouts, css styles, or even xsl transformations.
 These handy shortcuts make development faster, if you know what you can use by heart.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Developer font</title>
       <link>https://budavariam.github.io/posts/2020/02/08/developer-font/</link>
       <pubDate>Sat, 08 Feb 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/02/08/developer-font/</guid>
       <description>&lt;p&gt;A few days ago I came across a tweet about &lt;a href=&#34;https://www.jetbrains.com/lp/mono/&#34;&gt;Jetbrains Mono&lt;/a&gt;,
 the new free and open source font of Jetbrains.
 I have never used custom fonts for my developer environments, so I thought it would be a good start to give it a shot.
 Long story short, it was totally worth it.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>ELK adventures</title>
       <link>https://budavariam.github.io/posts/2020/01/18/elk-adventures/</link>
       <pubDate>Sat, 18 Jan 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/01/18/elk-adventures/</guid>
       <description>&lt;p&gt;I have an application that logs a lot, and during development I got tired of looking through the command line for the error logs, that were hidden by other logs (that were also necessary). So I looked around what is the preferred way of handling logs nowadays.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Plaintext Docs In Markdown</title>
       <link>https://budavariam.github.io/posts/2019/05/01/plaintext-docs-in-markdown/</link>
       <pubDate>Wed, 01 May 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2019/05/01/plaintext-docs-in-markdown/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;https://www.markdownguide.org/&#34;&gt;Markdown&lt;/a&gt; makes it easy to write formatted text quickly.
 It&amp;rsquo;s a plain text format that uses basic notations to add semantics to the document.
 The format is widely adopted, it is a very simple and efficient tool in the hands of a developer.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Groom merge request</title>
       <link>https://budavariam.github.io/posts/2019/04/25/groom-merge-request/</link>
       <pubDate>Thu, 25 Apr 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2019/04/25/groom-merge-request/</guid>
       <description>&lt;p&gt;Imagine you want to &lt;strong&gt;submit a huge merge request&lt;/strong&gt; (&lt;em&gt;gitlab terminology&lt;/em&gt;),
 that has many changes from a bunch of commits.
@@ -715,25 +602,20 @@ There are a lot of small changes. You don&amp;rsquo;t want to type their reverse
 You want to keep the commits, not squash them together in the end.
 &lt;strong&gt;What would you do?&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Flexbox zombies</title>
       <link>https://budavariam.github.io/posts/2018/05/06/flexbox-zombies/</link>
       <pubDate>Sun, 06 May 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2018/05/06/flexbox-zombies/</guid>
       <description>&lt;p&gt;A few days ago I&amp;rsquo;ve been thinking whether there&amp;rsquo;s a more interactive way of learning flexbox, rather than &lt;a href=&#34;https://css-tricks.com/snippets/css/a-guide-to-flexbox/&#34;&gt;this great guide&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Hello world</title>
       <link>https://budavariam.github.io/posts/2018/03/03/hello-world/</link>
       <pubDate>Sat, 03 Mar 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2018/03/03/hello-world/</guid>
       <description>&lt;p&gt;I just started my &lt;a href=&#34;https://pages.github.com/&#34;&gt;github pages&lt;/a&gt;
 site supported by &lt;a href=&#34;https://jekyllrb.com/&#34;&gt;Jekyll&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

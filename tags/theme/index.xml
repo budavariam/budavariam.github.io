@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>theme on Mátyás Budavári</title>
+    <title>Theme on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/theme/</link>
-    <description>Recent content in theme on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Theme on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 27 Jan 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/theme/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 27 Jan 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/theme/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Light Up My Mission Control</title>
       <link>https://budavariam.github.io/posts/2021/01/27/light-up-my-mission-control/</link>
       <pubDate>Wed, 27 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/01/27/light-up-my-mission-control/</guid>
       <description>&lt;p&gt;I&amp;rsquo;m currently following the trends with my dev setup.
 I use dark theme in almost all of my tools.
-That make my &lt;a href=&#34;https://en.wikipedia.org/wiki/Mission_Control_(macOS)&#34;&gt;Mission Control&lt;/a&gt; a monochrome mess.
+That make my &lt;a href=&#34;https://en.wikipedia.org/wiki/Mission_Control_%28macOS%29&#34;&gt;Mission Control&lt;/a&gt; a monochrome mess.
 Most of my tools have theming options, so a few months ago I decided to light things up.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,17 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>storybook on Mátyás Budavári</title>
+    <title>Storybook on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/storybook/</link>
-    <description>Recent content in storybook on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Storybook on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 04 Jul 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/storybook/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 04 Jul 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/storybook/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Storybook</title>
       <link>https://budavariam.github.io/posts/2020/07/04/storybook/</link>
       <pubDate>Sat, 04 Jul 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/07/04/storybook/</guid>
       <description>&lt;p&gt;When I develop new web components I find it frustrating that I have to run the app,
 click it through until the point I find my new visual, just to see how it behaves in a real life situation.
@@ -21,6 +26,5 @@ I&amp;rsquo;ve been looking for a component preview library for React,
 that is not invasive and I do not need to change my code with extra markup to make it work,
 &lt;a href=&#34;https://storybook.js.org/&#34;&gt;Storybook&lt;/a&gt; does exactly what I was looking for.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

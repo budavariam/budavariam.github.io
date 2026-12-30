@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>build on Mátyás Budavári</title>
+    <title>Build on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/build/</link>
-    <description>Recent content in build on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Build on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 13 Mar 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/build/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 13 Mar 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/build/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>VSCode Build With Multiple Commands</title>
       <link>https://budavariam.github.io/posts/2023/03/13/vscode-build-with-multiple-commands/</link>
       <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2023/03/13/vscode-build-with-multiple-commands/</guid>
       <description>&lt;p&gt;In the past few weeks, I became familiar with &lt;a href=&#34;https://lit.dev/&#34;&gt;LitElement&lt;/a&gt;.
 I love the &lt;a href=&#34;https://lit.dev/docs/tools/starter-kits/&#34;&gt;starter kit&lt;/a&gt;, but I hate to start up the manual build tasks.
 Nowadays, I work with VSCode a lot, so I tried to devise a convenient vendor locked-in solution for a change.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

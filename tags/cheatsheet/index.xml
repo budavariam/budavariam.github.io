@@ -1,65 +1,61 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>cheatsheet on Mátyás Budavári</title>
+    <title>Cheatsheet on Mátyás Budavári</title>
     <link>https://budavariam.github.io/tags/cheatsheet/</link>
-    <description>Recent content in cheatsheet on Mátyás Budavári</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Cheatsheet on Mátyás Budavári</description>
+    <image>
+      <title>Mátyás Budavári</title>
+      <url>https://budavariam.github.io/logo.png</url>
+      <link>https://budavariam.github.io/logo.png</link>
+    </image>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Nov 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://budavariam.github.io/tags/cheatsheet/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Nov 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://budavariam.github.io/tags/cheatsheet/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Getting Started With Kubernetes</title>
       <link>https://budavariam.github.io/posts/2022/11/19/getting-started-with-kubernetes/</link>
       <pubDate>Sat, 19 Nov 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/11/19/getting-started-with-kubernetes/</guid>
       <description>&lt;p&gt;So you&amp;rsquo;ve joined a new project as a developer, and that project uses Kubernetes.
 Everyone around you uses terms like &lt;code&gt;pods&lt;/code&gt;, &lt;code&gt;deployments&lt;/code&gt; and &lt;code&gt;configmaps&lt;/code&gt; and you don&amp;rsquo;t really know what they mean.
 Let me help you get started.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Hugo Development Tips</title>
       <link>https://budavariam.github.io/posts/2022/07/14/hugo-development-tips/</link>
       <pubDate>Thu, 14 Jul 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2022/07/14/hugo-development-tips/</guid>
       <description>&lt;p&gt;I&amp;rsquo;ve &lt;a href=&#34;https://budavariam.github.io/posts/2021/03/02/new-blog-engine/&#34;&gt;moved my blog content build to hugo&lt;/a&gt; more than a year ago, but I still forget how to achieve some basic things in &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt; or where to find them in the docs. I&amp;rsquo;ve put together this cheatsheet to help me later on. I hope it&amp;rsquo;ll benefit you as well.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Grep Sed AWK Filters</title>
       <link>https://budavariam.github.io/posts/2021/02/18/grep-sed-awk-filters/</link>
       <pubDate>Thu, 18 Feb 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2021/02/18/grep-sed-awk-filters/</guid>
       <description>&lt;p&gt;I usually work with *nix systems, and I process text all the time.
 This consists of CLI tool output, config file modifications and log files scanning.
 These utilities make it easy to search and manipulate plaintext data.
 I think they&amp;rsquo;re an essential part of any developer&amp;rsquo;s toolbox.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Emmet</title>
       <link>https://budavariam.github.io/posts/2020/04/12/emmet/</link>
       <pubDate>Sun, 12 Apr 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2020/04/12/emmet/</guid>
       <description>&lt;p&gt;In my opinion Emmet is an essential tool for web developers.
 You can code in abbreviations that you can translate into html layouts, css styles, or even xsl transformations.
 These handy shortcuts make development faster, if you know what you can use by heart.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Plaintext Docs In Markdown</title>
       <link>https://budavariam.github.io/posts/2019/05/01/plaintext-docs-in-markdown/</link>
       <pubDate>Wed, 01 May 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://budavariam.github.io/posts/2019/05/01/plaintext-docs-in-markdown/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;https://www.markdownguide.org/&#34;&gt;Markdown&lt;/a&gt; makes it easy to write formatted text quickly.
 It&amp;rsquo;s a plain text format that uses basic notations to add semantics to the document.
 The format is widely adopted, it is a very simple and efficient tool in the hands of a developer.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>
